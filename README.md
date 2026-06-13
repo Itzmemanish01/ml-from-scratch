@@ -24,7 +24,7 @@ This repo is that proof.
 | Linear Regression (Multivariate) | `supervised-ml/multivariate_regression` | ✅ Done | Vectorization, Feature Scaling, Z-score Normalization |
 | Logistic Regression | `supervised-ml/logistic_regression` | ✅ Done | Sigmoid, Binary Cross-Entropy, L2 Regularization |
 | Neural Network — Forward Propagation | `advanced-algorithms/forward_propogation` | ✅ Done | ReLU, Sigmoid, Matrix Multiplication, Layer Architecture |
-| Neural Network — Backpropagation | `advanced-algorithms/backward_propagation` | 🔄 In Progress | Chain Rule, Gradient Computation |
+| Neural Network — Backpropagation | `advanced-algorithms/backward_propagation` | ✅ Done | Chain Rule, Gradient Computation |
 
 ---
 
