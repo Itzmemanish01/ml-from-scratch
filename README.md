@@ -20,11 +20,11 @@ This repo is that proof.
 
 | Algorithm | Folder | Status | Key Concepts |
 |---|---|---|---|
-| Linear Regression (Univariate) | `course1/week1_linear_regression` | ✅ Done | Cost function, Gradient Descent |
-| Linear Regression (Multivariate) | `course1/week2_multivariate_regression` | ✅ Done | Vectorization, Feature Scaling, Z-score Normalization |
-| Logistic Regression | `course1/week3_logistic_regression` | ✅ Done | Sigmoid, Binary Cross-Entropy, L2 Regularization |
-| Neural Network — Forward Propagation | `course2/week1_neural_networks_forward_prop` | ✅ Done | ReLU, Sigmoid, Matrix Multiplication, Layer Architecture |
-| Neural Network — Backpropagation | `course2/week2_backpropagation` | 🔄 In Progress | Chain Rule, Gradient Computation |
+| Linear Regression (Univariate) | `supervised-ml/linear_regression` | ✅ Done | Cost function, Gradient Descent |
+| Linear Regression (Multivariate) | `supervised-ml/multivariate_regression` | ✅ Done | Vectorization, Feature Scaling, Z-score Normalization |
+| Logistic Regression | `supervised-ml/logistic_regression` | ✅ Done | Sigmoid, Binary Cross-Entropy, L2 Regularization |
+| Neural Network — Forward Propagation | `advanced-algorithms/forward_propogation` | ✅ Done | ReLU, Sigmoid, Matrix Multiplication, Layer Architecture |
+| Neural Network — Backpropagation | `advanced-algorithms/backward_propagation` | 🔄 In Progress | Chain Rule, Gradient Computation |
 
 ---
 
@@ -33,24 +33,21 @@ This repo is that proof.
 ```
 ml-from-scratch/
 │
-├── course1-supervised-ml/
-│   ├── week1_linear_regression/
-│   │   ├── linear_regression.py
-│   │   └── notes.md
-│   ├── week2_multivariate_regression/
-│   │   ├── multivariate_regression.py
-│   │   └── notes.md
-│   └── week3_logistic_regression/
-│       ├── logistic_regression.py
-│       └── notes.md
+├── supervised-ml/
+│   ├── linear_regression/
+│   │   ├── linear_regression.ipynb
+│   ├── multivariate_regression/
+│   │   ├── multivariate_regression.ipynb
+│   └── logistic_regression/
+│       ├── logistic_regression.ipynb
 │
-├── course2-advanced-algorithms/
-│   └── week1_neural_networks_forward_prop/
-│       ├── neural_network.py
-│       └── notes.md
-│
-├── utils/
-│   └── helper_functions.py
+├── advanced-algorithms/
+│   ├── neural_network/
+│   │   ├── 2 layer neural network.ipynb
+│   ├── forward_propogation/
+│   │   ├── forward_propogation.ipynb
+│   └── backward_propogation/
+│       ├── packward_propogation.ipynb
 │
 └── README.md
 ```
