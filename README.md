@@ -95,9 +95,9 @@ python course1-supervised-ml/week1_linear_regression/linear_regression.py
 
 ## What's Next
 
-- [ ] Backpropagation from scratch (Course 2, Week 2)
 - [ ] Multi-class classification (Softmax)
 - [ ] Full neural network training loop (forward + backward + update)
+- [ ] Decision Tree
 
 ---
 
